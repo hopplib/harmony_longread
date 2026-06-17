@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Как создать свою книгу — типография «Гармония»</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,500;1,700;1,800&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="longread.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"></div>
+
+<!-- ============ SPINE RAIL (corешки / chapter nav) ============ -->
+<nav class="rail" aria-label="Главы">
+  <div class="rail__top"><span class="rail__mark" aria-hidden="true"></span></div>
+  <div class="rail__list">
+    <a class="spine" data-target="ch01" href="#ch01"><span class="spine__txt"><span class="spine__num">01</span></span></a>
+    <a class="spine" data-target="ch02" href="#ch02"><span class="spine__txt"><span class="spine__num">02</span></span></a>
+    <a class="spine" data-target="ch03" href="#ch03"><span class="spine__txt"><span class="spine__num">03</span></span></a>
+    <a class="spine" data-target="ch04" href="#ch04"><span class="spine__txt"><span class="spine__num">04</span></span></a>
+    <a class="spine" data-target="ch05" href="#ch05"><span class="spine__txt"><span class="spine__num">05</span></span></a>
+    <a class="spine" data-target="ch06" href="#ch06"><span class="spine__txt"><span class="spine__num">06</span></span></a>
+    <a class="spine" data-target="ch07" href="#ch07"><span class="spine__txt"><span class="spine__num">07</span></span></a>
+    <a class="spine" data-target="ch08" href="#ch08"><span class="spine__txt"><span class="spine__num">08</span></span></a>
+    <a class="spine" data-target="ch09" href="#ch09"><span class="spine__txt"><span class="spine__num">09</span></span></a>
+    <a class="spine" data-target="ch10" href="#ch10"><span class="spine__txt"><span class="spine__num">10</span></span></a>
+  </div>
+</nav>
+
+<!-- mobile bar -->
+<div class="mbar"><div class="mbar__t"><span class="mbar__mark"></span><b>01</b><span>Редактура</span></div><div class="mbar__t" style="color:var(--green-ink)">ГАРМОНИЯ</div></div>
+
+<div class="page">
+
+  <!-- ===================== HERO / MASTHEAD ===================== -->
+  <header class="hero" data-screen-label="Обложка">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__topbar">
+
+      <div class="hero__tag">Лонгрид&nbsp;/&nbsp;Типография «Гармония»</div>
+    </div>
+    <div class="hero__main">
+      <div class="hero__kicker">Гид для авторов</div>
+      <h1 class="hero__title">Как создать<br>свою книгу</h1>
+      <p class="hero__sub">Путь от рукописи до&nbsp;готового тиража</p>
+      <div class="hero__meta">
+        <div><b>10</b><span>глав</span></div>
+        <div><b>~12</b><span>минут чтения</span></div>
+        <div><b>от 10</b><span>экземпляров в тираже</span></div>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- ===================== INTRO ===================== -->
+  <section class="intro">
+    <div class="wrap"><div class="col lead">
+      <p class="dropcap">У многих авторов книга долго живёт в файле. В папке на рабочем столе, в заметках, в Word, в черновиках, в распечатанных страницах с правками. Иногда это роман, который писался несколько лет. Иногда сборник стихов, семейная история, манга или комикс. Формат может быть разным, но момент почти всегда один и тот же: текст уже есть, идея есть, а дальше появляется вопрос — <span class="q">как превратить всё это в настоящую книгу?</span></p>
+      <p>Не просто в распечатку. Не в стопку листов. А именно в книгу: с обложкой, аккуратной вёрсткой, правильным форматом, переплётом, корешком, страницами, которые приятно листать, и ощущением законченной работы.</p>
+      <p>Создание книги — это не одно действие. Это <span class="hl">путь</span>. Сначала текст должен стать готовым для читателя. Потом он получает форму: страницы, поля, титульные элементы, обложку. После этого подбираются бумага, печать, переплёт и дополнительные детали. Если книга планируется не только для личного тиража, отдельно решаются вопросы ISBN и выходных сведений.</p>
+      <p>На каждом этапе есть свои нюансы. Одно дело читать текст с экрана. Совсем другое — держать книгу в руках. На бумаге иначе ощущается размер страницы, плотность, цвет, обложка, расстояние между строками, даже воздух вокруг текста. Именно поэтому книга не должна быть просто «выведенным на печать файлом». Она должна быть подготовлена как издание.</p>
+      <p>В типографии «Гармония» мы часто видим, как авторы приходят к этому моменту впервые. Для кого-то это личный проект, для кого-то первый авторский тираж, для кого-то книга, которую давно хотелось подарить, продать или показать читателям. И почти всегда главный вопрос звучит одинаково: «Что нужно, чтобы из этого получилась настоящая книга?»</p>
+      <p><span class="q">Разбираем путь по шагам.</span></p>
+    </div></div>
+  </section>
+
+  <!-- ===================== 01 РЕДАКТУРА ===================== -->
+  <section class="ch" id="ch01" data-chapter data-no="01" data-short="Редактура" data-screen-label="Глава 01 · Редактура">
+    <div class="plate">
+      <div class="plate__bg" style="background-image:url('images/img_columns.png')"></div>
+      <span class="plate__no" aria-hidden="true">01</span>
+      <div class="plate__inner">
+        <div class="plate__vol">Том 01 · Редактура</div>
+        <div>
+          <h2 class="plate__title">Текст должен быть готов к&nbsp;печати</h2>
+          <p class="plate__lede">Книга начинается не с печатной машины, а с&nbsp;текста.</p>
+        </div>
+      </div>
+    </div>
+    <div class="chapter"><div class="wrap">
+      <div class="v-twocol">
+        <div class="col" style="margin-inline:0">
+          <p class="eyebrow">Редактура и корректура</p>
+          <p>Книга начинается не с печатной машины и не с переплёта. Она начинается с текста. Даже самая красивая обложка не спасёт книгу, если внутри читатель постоянно спотыкается об ошибки, повторы, сбитую мысль или неаккуратные фразы. В печатном виде такие вещи ощущаются сильнее. На экране ошибку можно быстро исправить и забыть. <span class="hl">В тираже она остаётся на каждой странице каждого экземпляра.</span></p>
+          <p>Автору сложно вычитывать себя — и это нормально. Мозг привыкает к тексту и часто видит не то, что написано, а то, что автор хотел написать. Поэтому перед печатью стоит заложить время на внимательную самостоятельную вычитку или работу с редактором и корректором, если книга готовится для продажи, презентации или широкой аудитории.</p>
+          <p>Важно разделять зоны ответственности. Типография не заменяет редактора и корректора. Она не переписывает текст, не исправляет стиль, не проверяет сюжет и не вычитывает книгу постранично. Текст должен быть подготовлен до передачи в печать — это задача автора или профильных специалистов.</p>
+        </div>
+        <div class="side">
+          <div class="sidecard">
+            <h4>Редактура ≠ корректура</h4>
+            <p><b style="color:var(--ink)">Редактура</b> отвечает за смысл и структуру: помогает тексту стать цельнее, убрать лишнее, усилить слабые места. Особенно важна для художественных книг, воспоминаний и нон-фикшна.</p>
+            <p style="margin-top:14px"><b style="color:var(--ink)">Корректура</b> — это работа с ошибками: опечатки, пунктуация, лишние пробелы. Мелочь, пока книга не напечатана.</p>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ===================== 02 ВЁРСТКА ===================== -->
+  <section class="ch" id="ch02" data-chapter data-no="02" data-short="Вёрстка" data-screen-label="Глава 02 · Вёрстка">
+    <div class="plate">
+      <div class="plate__bg" style="background-image:url('images/img_paperstack.png')"></div>
+      <span class="plate__no" aria-hidden="true">02</span>
+      <div class="plate__inner">
+        <div class="plate__vol">Том 02 · Вёрстка</div>
+        <div>
+          <h2 class="plate__title">Момент, когда текст становится книгой</h2>
+          <p class="plate__lede">Word-файл и книжный макет — это разные вещи.</p>
+        </div>
+      </div>
+    </div>
+    <div class="chapter"><div class="wrap"><div class="col">
+      <p class="eyebrow">Вёрстка</p>
+      <p>Многие думают, что если текст набран в Word, то книга почти готова. На практике Word-файл и книжный макет — это разные вещи. Вёрстка — это этап, на котором текст получает форму книги. У него появляются необходимые эстетические атрибуты и технологические нормы. Это не просто «красиво разложить текст». Это сделать так, чтобы книгу было удобно читать.</p>
+    </div></div></div>
+
+    <div class="bleed">
+      <div class="bleed__bg" style="background-image:url('images/img_columns.png')"></div>
+      <div class="wrap"><div class="col">
+        <blockquote class="pull">Хорошая вёрстка <span class="green">почти незаметна.</span> Читатель не думает о полях и шрифте — он&nbsp;просто читает.</blockquote>
+      </div></div>
+    </div>
+
+    <div class="chapter"><div class="wrap"><div class="col">
+      <p>В книжной вёрстке много деталей, которые напрямую влияют на восприятие. Внутреннее поле должно учитывать переплёт: если сделать его слишком маленьким, часть текста уйдёт в корешок, и книгу придётся раскрывать с усилием. Неподходящий шрифт может выглядеть эффектно на экране, но удорожать печать.</p>
+      <p>Особенно внимательно нужно работать с книгами, где важен визуал: комиксами, мангой, артбуками, иллюстрированными историями. Здесь страница воспринимается не только как текст, а как композиция. Важно, чтобы изображения не теряли детали, развороты смотрелись цельно, а значимые элементы не уходили слишком близко к обрезу или корешку.</p>
+      <p>Обложка тоже требует подготовки. У неё есть лицевая сторона, задняя сторона и <span class="hl">корешок</span>. Толщина корешка зависит от количества страниц, плотности бумаги и типа переплёта. Если рассчитать его неправильно, название может съехать, и готовая книга будет выглядеть неаккуратно.</p>
+      <p>Перед печатью макет делают в PDF — чтобы сохранить шрифты, расположение элементов, изображения и структуру страниц. Но даже PDF нужно проверять: совпадает ли формат, есть ли вылеты под обрез, не пропали ли шрифты, достаточно ли качество изображений, правильно ли подготовлена обложка.</p>
+    </div></div></div>
+  </section>
+
+  <!-- ===================== 03 ОБЛОЖКА ===================== -->
+  <section class="ch" id="ch03" data-chapter data-no="03" data-short="Обложка" data-screen-label="Глава 03 · Обложка">
+    <div class="plate">
+      <div class="plate__bg" style="background-image:url('images/img_emboss.png')"></div>
+      <span class="plate__no" aria-hidden="true">03</span>
+      <div class="plate__inner">
+        <div class="plate__vol">Том 03 · Обложка и материалы</div>
+        <div>
+          <h2 class="plate__title">Первое впечатление от&nbsp;книги</h2>
+          <p class="plate__lede">То, что встречает нового читателя первым.</p>
+        </div>
+      </div>
+    </div>
+    <div class="chapter"><div class="wrap">
+      <div class="v-feature rev">
+        <figure class="figure">
+          <img src="images/img_emboss.png" alt="Тиснение на обложке">
+          <figcaption><b>01</b> Тиснение и фактура обложки · ч/б</figcaption>
+        </figure>
+        <div class="col" style="margin-inline:0">
+          <p class="eyebrow">Обложка и материалы</p>
+          <p>Невозможно недооценивать важность текста, но именно обложка встречает нового читателя первой. По ней книгу замечают, берут в руки, открывают, фотографируют, дарят и ставят на полку. Она не обязана быть сложной — она должна быть точной. Иногда сильнее работает минимализм, иногда яркая иллюстрация или плотный цвет, тиснение.</p>
+          <p>Обложка — это обещание читателю. Она заранее задаёт тон и помогает понять характер книги ещё до первой страницы.</p>
+        </div>
+      </div>
+    </div></div>
+    <div class="chapter" style="padding-top:0"><div class="wrap"><div class="col">
+      <p>Бумага внутри тоже влияет на восприятие. Для текстовой книги важна комфортная читаемость, для графики — чёткость линий и передача деталей, для цветных иллюстраций — насыщенность и стабильность цвета. Одна и та же книга на разной бумаге может ощущаться совершенно по-разному.</p>
+      <p>Есть и дополнительные способы сделать издание выразительнее: ламинация, тиснение, форзацы, суперобложка. Но здесь важно не переборщить. Хорошая книга не обязана использовать все возможные эффекты — иногда достаточно одного точного акцента.</p>
+    </div></div></div>
+    <div class="bleed">
+      <div class="bleed__bg" style="background-image:url('images/img_fold.png')"></div>
+      <div class="wrap"><div class="col">
+        <blockquote class="pull">Файлу всё равно, какая у&nbsp;него бумага. <span class="green">А книге — нет.</span></blockquote>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- ===================== 04 ПЕРЕПЛЁТ ===================== -->
+  <section class="ch" id="ch04" data-chapter data-no="04" data-short="Переплёт" data-screen-label="Глава 04 · Переплёт">
+    <div class="plate">
+      <div class="plate__bg" style="background-image:url('images/img_fold.png')"></div>
+      <span class="plate__no" aria-hidden="true">04</span>
+      <div class="plate__inner">
+        <div class="plate__vol">Том 04 · Переплёт</div>
+        <div>
+          <h2 class="plate__title">Каким будет первое ощущение</h2>
+          <p class="plate__lede">Не просто способ скрепить страницы — характер книги.</p>
+        </div>
+      </div>
+    </div>
+    <div class="chapter"><div class="wrap"><div class="col">
+      <p class="eyebrow">Переплёт</p>
+      <p>Переплёт — это не только способ скрепить страницы. Это характер книги. Один и тот же текст может восприниматься по-разному в мягком клеевом переплёте, твёрдой обложке, на скрепке или на пружине. Здесь нет универсального решения: всё зависит от задачи, объёма, бюджета, срока и того, как книга должна использоваться.</p>
+    </div></div></div>
+    <div class="chapter" style="padding-top:0"><div class="wrap"><div class="col" style="max-width:54rem">
+      <div class="specs">
+        <div class="spec"><div class="spec__no">01</div><div class="spec__name">Клеевой<span>популярный · доступный</span></div><div class="spec__txt"><p>Один из самых популярных вариантов для авторских книг. Выглядит аккуратно, подходит для любого формата и делает тираж доступнее. Часто выбирают для первого выпуска.</p></div></div>
+        <div class="spec"><div class="spec__no">02</div><div class="spec__name">Твёрдый<span>весомый · подарочный</span></div><div class="spec__txt"><p>Вариант для изданий, которые должны ощущаться особенно весомо. Добавляет не только прочности, но и эмоциональной ценности. Его приятно вручать, подписывать и держать в руках.</p></div></div>
+        <div class="spec"><div class="spec__no">03</div><div class="spec__name">Скрепка<span>тонкий · 180°</span></div><div class="spec__txt"><p>Подходит для тонких изданий: небольшой комикс, инструкция, программа мероприятия, промо-брошюра. Раскрывается на 180 градусов — можно делать красивые развороты.</p></div></div>
+        <div class="spec"><div class="spec__no">04</div><div class="spec__name">Пружина<span>практичный · раскрывается</span></div><div class="spec__txt"><p>Хороша там, где изделие должно легко раскрываться и оставаться открытым на нужной странице. Удобно для методичек, учебных пособий и проектов, которыми пользуются руками.</p></div></div>
+      </div>
+      <p style="margin-top:34px">Выбор переплёта лучше делать <span class="hl">до</span> финальной подготовки макета. От него зависят поля, корешок, обложка, раскрываемость и итоговая толщина. Если сначала сверстать книгу «как получится», а потом выбрать переплёт, могут появиться технические проблемы.</p>
+      <p>Книги в клеевом и твёрдом переплёте обычно не делают по одному экземпляру — это не листовка и не разовая распечатка. На подготовку оборудования, материалов и сборку уходит время, поэтому в «Гармонии» такие книги печатаются тиражом <span class="hl">от 10 экземпляров</span>. Можно не уходить сразу в большой тираж, но получить небольшую партию: для первых читателей, презентации, продажи, подарков или проверки спроса.</p>
+    </div></div></div>
+  </section>
+
+  <!-- ===================== 05 ПЕЧАТЬ ===================== -->
+  <section class="ch" id="ch05" data-chapter data-no="05" data-short="Печать и сроки" data-screen-label="Глава 05 · Печать">
+    <div class="plate">
+      <div class="plate__bg" style="background-image:url('images/img_spotlight.png')"></div>
+      <span class="plate__no" aria-hidden="true">05</span>
+      <div class="plate__inner">
+        <div class="plate__vol">Том 05 · Печать и сроки</div>
+        <div>
+          <h2 class="plate__title">Почему книга не&nbsp;делается «на завтра»</h2>
+          <p class="plate__lede">Больше этапов, больше ручной работы, больше точности.</p>
+        </div>
+      </div>
+    </div>
+    <div class="bleed" style="min-height:54vh">
+      <div class="bleed__bg" style="background-image:url('images/img_spotlight.png')"></div>
+      <div class="wrap"><div class="col">
+        <blockquote class="pull">Книга — это не срочная листовка и не визитка. У неё <span class="green">больше мест, где важна точность.</span></blockquote>
+      </div></div>
+    </div>
+    <div class="chapter"><div class="wrap"><div class="col">
+      <p class="eyebrow">Печать и сроки</p>
+      <p>Качественная книга требует времени. Если сильно торопить производство, можно потерять то, ради чего книга вообще печатается: аккуратность, прочность, внешний вид и приятное ощущение в руках.</p>
+      <p>Пробный экземпляр или небольшой первый тираж помогает увидеть книгу в реальности. На экране всё воспринимается иначе: цвета светятся, белое поле кажется чище, масштаб страницы ощущается по-другому. После печати всё становится понятно.</p>
+      <p>В «Гармонии» можно начать с небольшого тиража <span class="hl">от 10 книг</span>. Это хороший вариант для автора, который хочет получить не один случайный экземпляр, а полноценную партию — уже пригодную для продажи, подарков, презентации или первых отзывов. Первый тираж не обязан быть огромным. Важно не количество коробок, а качество старта.</p>
+    </div></div></div>
+  </section>
+
+  <!-- ===================== 06 ISBN ===================== -->
+  <section class="ch" id="ch06" data-chapter data-no="06" data-short="ISBN и статус" data-screen-label="Глава 06 · ISBN">
+    <div class="plate">
+      <div class="plate__bg" style="background-image:url('images/img_halftone.png')"></div>
+      <span class="plate__no" aria-hidden="true">06</span>
+      <div class="plate__inner">
+        <div class="plate__vol">Том 06 · ISBN</div>
+        <div>
+          <h2 class="plate__title">Выходные сведения и официальный статус</h2>
+          <p class="plate__lede">Личный тираж или официальное издание — разница в деталях.</p>
+        </div>
+      </div>
+    </div>
+    <div class="chapter"><div class="wrap"><div class="col">
+      <p class="eyebrow">Официальный статус</p>
+      <p>Не каждой книге нужен официальный издательский статус. Если автор печатает небольшой тираж для семьи, друзей, закрытой презентации или личного архива, книгу можно сделать <span class="hl">без ISBN</span>. Она всё равно будет настоящей: с обложкой, переплётом, страницами и аккуратной печатью. Просто её задача будет личной, а не издательской.</p>
+      <p>Но если книга готовится для продажи, размещения в каталогах, передачи в магазины или официального распространения — появляются дополнительные вопросы.</p>
+    </div></div></div>
+    <div class="chapter" style="padding-top:0"><div class="wrap"><div class="col" style="max-width:54rem">
+      <div class="sheet">
+        <div class="sheet__row"><div class="sheet__k"><span class="mono">ISBN</span></div><div class="sheet__v">Международный стандартный книжный номер. Помогает идентифицировать издание и отличать его от других книг, включая разные версии одного произведения. Для личного тиража может быть не нужен, для официальной продажи часто важен.</div></div>
+        <div class="sheet__row"><div class="sheet__k">Выходные<br>сведения</div><div class="sheet__v">Информация о книге: автор, название, место и год выпуска, издательские данные, тираж, ISBN при наличии. Размещаются не случайно, а по правилам.</div></div>
+        <div class="sheet__row"><div class="sheet__k">ГОСТ Р<br>7.0.4-2020</div><div class="sheet__v">В России требования к выходным сведениям описывает стандарт «Издания. Выходные сведения».</div></div>
+        <div class="sheet__row"><div class="sheet__k">Типография ≠<br>издательство</div><div class="sheet__v">Типография изготавливает книгу физически: печатает, переплетает, помогает с макетом и материалами. Официальное издательское оформление — отдельная задача, которую автору нужно продумать заранее.</div></div>
+      </div>
+      <p style="margin-top:34px">Ещё до печати стоит понять: книга делается для личного использования или для официального распространения? От ответа зависит, нужны ли ISBN, выходные сведения и другие формальные элементы. Исправлять это после готового тиража будет сложнее.</p>
+    </div></div></div>
+  </section>
+
+  <!-- ===================== 07 ПОДГОТОВКА ===================== -->
+  <section class="ch" id="ch07" data-chapter data-no="07" data-short="Подготовка" data-screen-label="Глава 07 · Подготовка">
+    <div class="plate">
+      <div class="plate__bg" style="background-image:url('images/img_wave.png')"></div>
+      <span class="plate__no" aria-hidden="true">07</span>
+      <div class="plate__inner">
+        <div class="plate__vol">Том 07 · Подготовка</div>
+        <div>
+          <h2 class="plate__title">Что подготовить перед обращением</h2>
+          <p class="plate__lede">С чем прийти, чтобы разговор был точным.</p>
+        </div>
+      </div>
+    </div>
+    <div class="chapter"><div class="wrap"><div class="col">
+      <p class="eyebrow">Перед типографией</p>
+      <p>Автору не нужно знать все технические детали. Но важно понимать основу проекта — заранее представить, какой должна быть книга:</p>
+    </div></div></div>
+    <div class="chapter" style="padding-top:0"><div class="wrap"><div class="col" style="max-width:54rem">
+      <div class="checks">
+        <div class="check"><span class="check__i">Ф</span><div><p><span>Формат.</span> Какого размера будет книга.</p></div></div>
+        <div class="check"><span class="check__i">О</span><div><p><span>Объём.</span> Сколько примерно страниц.</p></div></div>
+        <div class="check"><span class="check__i">И</span><div><p><span>Иллюстрации.</span> Будут ли изображения внутри.</p></div></div>
+        <div class="check"><span class="check__i">Ц</span><div><p><span>Цвет.</span> Нужен ли цвет в блоке или чёрно-белый текст.</p></div></div>
+        <div class="check"><span class="check__i">П</span><div><p><span>Переплёт.</span> Какой хочется и для чего.</p></div></div>
+        <div class="check"><span class="check__i">Т</span><div><p><span>Тираж и сроки.</span> Для чего печатается и в каком количестве.</p></div></div>
+      </div>
+      <p style="margin-top:34px">Эти ответы помогают быстрее определить технологию, материалы и стоимость. Книга для личного архива и книга для продажи требуют разного подхода. Также важно подготовить материалы: финальный текст, изображения в хорошем качестве, обложку или идею обложки.</p>
+      <p>Чем яснее задача, тем точнее результат. Но даже если автор пока не знает всех нюансов — это не проблема. Главное — прийти не с абстрактным «хочу книгу», а с пониманием, <span class="hl">какой опыт должен получить читатель</span>, когда возьмёт её в руки.</p>
+    </div></div></div>
+  </section>
+
+  <!-- ===================== 08 ОШИБКИ ===================== -->
+  <section class="ch" id="ch08" data-chapter data-no="08" data-short="Ошибки" data-screen-label="Глава 08 · Ошибки">
+    <div class="plate">
+      <div class="plate__bg" style="background-image:url('images/img_ink.png')"></div>
+      <span class="plate__no" aria-hidden="true">08</span>
+      <div class="plate__inner">
+        <div class="plate__vol">Том 08 · Ошибки</div>
+        <div>
+          <h2 class="plate__title">Что чаще всего допускают авторы</h2>
+          <p class="plate__lede">Чего стоит избежать ещё до печати.</p>
+        </div>
+      </div>
+    </div>
+    <div class="chapter"><div class="wrap"><div class="col" style="max-width:54rem">
+      <p class="eyebrow">Частые ошибки</p>
+      <div class="miss">
+        <div class="miss__item"><div class="miss__n" aria-hidden="true"></div><div class="miss__b"><h4>Считать, что файл уже является книгой</h4><p>Текстовый документ может быть основой, но не готовым изданием. Чтобы он стал книгой, нужны вёрстка, формат, поля, обложка, корректный PDF и учёт переплёта.</p></div></div>
+        <div class="miss__item"><div class="miss__n" aria-hidden="true"></div><div class="miss__b"><h4>Не закладывать время</h4><p>Книгу невозможно качественно сделать «между делом», особенно если речь о твёрдом переплёте. Здесь есть этапы, которые нельзя ускорить без потери результата.</p></div></div>
+        <div class="miss__item"><div class="miss__n" aria-hidden="true"></div><div class="miss__b"><h4>Изображения низкого качества</h4><p>На экране они могут выглядеть нормально, но в печати становятся размытыми или тёмными. Для графических изданий это особенно заметно.</p></div></div>
+        <div class="miss__item"><div class="miss__n" aria-hidden="true"></div><div class="miss__b"><h4>Забыть про корешок</h4><p>Если книга будет в клеевом или твёрдом переплёте, обложку нужно рассчитывать с учётом толщины блока. Иначе готовое изделие будет выглядеть случайно.</p></div></div>
+        <div class="miss__item"><div class="miss__n" aria-hidden="true"></div><div class="miss__b"><h4>Сразу печатать большой тираж</h4><p>Первый небольшой тираж помогает увидеть книгу как предмет и понять, всё ли работает: формат, бумага, обложка, цвет, раскрываемость, читаемость.</p></div></div>
+        <div class="miss__item"><div class="miss__n" aria-hidden="true"></div><div class="miss__b"><h4>Выбирать самый дорогой вариант «для солидности»</h4><p>Твёрдый переплёт, тиснение и дорогая бумага бывают сильным решением — но только если подходят книге. Иногда аккуратный мягкий переплёт выглядит честнее.</p></div></div>
+      </div>
+    </div></div></div>
+  </section>
+
+  <!-- ===================== 09 ПЕРВЫЙ ТИРАЖ ===================== -->
+  <section class="ch" id="ch09" data-chapter data-no="09" data-short="Первый тираж" data-screen-label="Глава 09 · Первый тираж">
+    <div class="plate">
+      <div class="plate__bg" style="background-image:url('images/img_swirl.png')"></div>
+      <span class="plate__no" aria-hidden="true">09</span>
+      <div class="plate__inner">
+        <div class="plate__vol">Том 09 · Первый тираж</div>
+        <div>
+          <h2 class="plate__title">Первый тираж — это не&nbsp;страшно</h2>
+          <p class="plate__lede">Десять аккуратных экземпляров — это уже книга.</p>
+        </div>
+      </div>
+    </div>
+    <div class="chapter"><div class="wrap"><div class="col">
+      <p>Многие авторы долго не решаются печатать книгу. Кто-то боится, что проект ещё недостаточно хорош. Кто-то ждёт идеального момента. Кто-то думает, что печать — это сразу большой тираж, большие вложения и огромная ответственность. На самом деле первый тираж может быть небольшим.</p>
+      <div class="bignum">
+        <div class="bignum__n">от&nbsp;<em>10</em></div>
+        <div class="bignum__cap">экземпляров в клеевом и твёрдом переплёте</div>
+      </div>
+      <p>Это хороший старт для автора, который хочет увидеть свою работу в настоящем виде, но не готов сразу уходить в большие объёмы. Небольшой тираж позволяет показать книгу первым читателям, провести презентацию, сделать подарки, начать продажи через соцсети или просто наконец-то подержать результат в руках.</p>
+      <p>Печатная книга меняет отношение к проекту. Пока текст лежит в документе, его легко бесконечно править, откладывать и сомневаться. Когда появляется готовая книга, работа получает форму. <span class="hl">Для автора это момент, когда идея становится реальностью.</span></p>
+    </div></div></div>
+  </section>
+
+  <!-- ===================== 10 ФИНАЛ ===================== -->
+  <section class="ch" id="ch10" data-chapter data-no="10" data-short="Финал" data-screen-label="Глава 10 · Финал">
+    <div class="plate">
+      <div class="plate__bg" style="background-image:url('images/img_wave.png')"></div>
+      <span class="plate__no" aria-hidden="true">10</span>
+      <div class="plate__inner">
+        <div class="plate__vol">Том 10 · Финал</div>
+        <div>
+          <h2 class="plate__title">Книга должна выйти из&nbsp;файла</h2>
+          <p class="plate__lede">Идея становится предметом.</p>
+        </div>
+      </div>
+    </div>
+    <div class="chapter"><div class="wrap"><div class="col">
+      <p class="eyebrow">Финал</p>
+      <p>Создание книги — это путь от текста к предмету. Сначала автор готовит содержание и вычитывает текст. Потом книга получает форму: вёрстку, формат, обложку, поля, страницы и развороты. После этого выбираются бумага, печать, переплёт и дополнительные элементы. Если книга готовится к официальному распространению, заранее решаются вопросы ISBN и выходных сведений.</p>
+      <p>Каждый этап влияет на итог. Чистый текст делает книгу уважительной к читателю. Вёрстка делает чтение удобным. Обложка создаёт первое впечатление. Бумага и переплёт формируют ощущение в руках. Сроки дают возможность сделать всё аккуратно, без спешки и случайных ошибок.</p>
+      <p>В типографии «Гармония» можно пройти практическую часть этого пути: подготовить макет к печати, подобрать бумагу, выбрать переплёт, рассчитать обложку и корешок, напечатать небольшой тираж от 10 книг. Книга не обязана начинаться с большого тиража. Она может начаться с десяти аккуратных экземпляров. С первой обложки. С первого корешка. С первого момента, когда автор берёт её в руки и понимает: это больше не файл.</p>
+    </div></div></div>
+
+    <div class="closing">
+      <div class="closing__bg" aria-hidden="true"></div>
+      <div class="closing__inner">
+        <div class="closing__pre">С первого корешка</div>
+        <h2 class="closing__big">Это <em>
+КНИГА</em></h2>
+        <p class="closing__txt">Если ваша рукопись, история или проект давно ждут своего момента — возможно, пора дать им форму.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot__grid">
+        <div>
+          <img class="foot__logo" src="images/logo.png" alt="Типография Гармония">
+          <p class="foot__note">В «Гармонии» можно напечатать книгу так, чтобы её хотелось читать, дарить, сохранять и показывать другим. От макета и бумаги до переплёта, корешка и первого тиража.</p>
+        </div>
+        <div class="foot__meta">
+          Редактура и&nbsp;корректура<br>
+          Вёрстка и&nbsp;подготовка макета<br>
+          Бумага и&nbsp;материалы<br>
+          Переплёт · корешок<br>
+          Тираж от&nbsp;10&nbsp;экземпляров
+        </div>
+      </div>
+      <div class="foot__credit">
+        <span>Типография «Гармония» · Лонгрид</span>
+        <span>Как создать свою книгу · 2025</span>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /.page -->
+
+<!-- ===================== TWEAKS ===================== -->
+<aside class="twk" aria-label="Tweaks">
+  <div class="twk__hd"><b>Настройки</b><button class="twk__x" title="Закрыть">✕</button></div>
+  <div class="twk__body">
+    <div>
+      <div class="twk__sect">Тема</div>
+      <span class="twk__lbl">Светлая / тёмная версия</span>
+      <div class="seg" data-name="theme">
+        <button data-val="dark" class="on">Тёмная</button>
+        <button data-val="light">Светлая</button>
+      </div>
+    </div>
+    <div>
+      <span class="twk__lbl">Акцентный цвет</span>
+      <div class="swatches">
+        <div class="sw on" data-val="green" style="background:#aedb2e" title="Зелёный"></div>
+        <div class="sw" data-val="lime" style="background:#bdf226" title="Лайм"></div>
+        <div class="sw" data-val="olive" style="background:#c2cf6a" title="Оливково-жёлтый"></div>
+      </div>
+    </div>
+
+  </div>
+</aside>
+
+<template id="__bundler_thumbnail">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <rect width="100" height="100" fill="#0a0a0b"/>
+    <rect x="30" y="30" width="40" height="40" rx="3" fill="none" stroke="#aedb2e" stroke-width="3"/>
+    <path d="M44 44 q6 -8 12 0 q-6 8 -12 0Z" fill="#aedb2e"/>
+  </svg>
+</template>
+
+<script src="longread.js"></script>
+</body>
+</html>
